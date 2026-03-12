@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asim Ghimire - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="Images/Logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ScrollyVideo — handles buttery smooth scroll-driven video -->
+  <script src="https://cdn.jsdelivr.net/npm/scrolly-video@latest/dist/scrolly-video.js"></script>
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Preloader Overlay -->
+  <div id="preloader">
+    <div class="loader-card">
+      <div class="loader-content">
+        <p>loading</p>
+        <div class="words">
+          <span class="word">Education</span>
+          <span class="word">Experience</span>
+          <span class="word">Projects</span>
+          <span class="word">Contact</span>
+          <span class="word">About Me</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <img src="Images/Logo.png" alt="Logo"
+        style="height:1.6em;width:auto;vertical-align:middle;margin-right:0.4em;display:inline-block;filter:drop-shadow(0 2px 8px #0a0a0a);">
+      Asim Ghimire
+    </div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <!-- Portrait Video (scroll-controlled via ScrollyVideo) -->
+    <!-- CHANGED: was <video>, now a plain div — ScrollyVideo injects a canvas inside -->
+    <div id="hero-video-container" class="hero-portrait"></div>
+
+    <!-- Marquee Name (dual-layer: solid behind portrait, outlined in front) -->
+    <div class="marquee-zone name-reveal-mask">
+
+      <!-- Solid layer — visible on dark bg -->
+      <div class="name-marquee-wrap solid-layer">
+        <div class="name-marquee">
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+        </div>
+      </div>
+
+      <!-- Outline layer — hollow/knockout over the face -->
+      <div class="name-marquee-wrap outline-layer">
+        <div class="name-marquee">
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+          <span class="name-block"><span class="name-text">ASIM</span><span class="spacer"></span><span
+              class="name-text">GHIMIRE</span></span>
+          <span class="dot-sep">·</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll-Triggered Button Overlay -->
+    <div class="scroll-buttons-overlay" id="scroll-buttons-overlay">
+      <div class="scroll-buttons-backdrop"></div>
+      <div class="scroll-buttons-container">
+        <a href="#contact" class="scroll-btn scroll-btn-left action-card ac-hire">
+          <div>
+            <div class="ac-title">Hire Me</div>
+          </div>
+          <div class="ac-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </div>
+        </a>
+        <a href="Images/Asim_Ghimire_CV.pdf" download class="scroll-btn scroll-btn-right action-card ac-resume">
+          <div>
+            <div class="ac-title">Resume</div>
+          </div>
+          <div class="ac-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Subtitle Row -->
+    <div class="subtitle-row">
+      <span class="role">Full Stack Developer</span>
+      <span class="location">Kathmandu, Nepal — 2026</span>
+    </div>
+
+    <!-- Diagonal Services Belt -->
+    <div class="services-belt-outer">
+      <div class="services-belt">
+        <div class="services-ticker">
+          <span class="services-item">Full Stack Dev<span class="s-sep">✦</span></span>
+          <span class="services-item">Web Design<span class="s-sep">✦</span></span>
+          <span class="services-item">API Development<span class="s-sep">✦</span></span>
+          <span class="services-item">UI / UX<span class="s-sep">✦</span></span>
+          <span class="services-item">React & Node<span class="s-sep">✦</span></span>
+          <span class="services-item">Database Design<span class="s-sep">✦</span></span>
+          <span class="services-item">DevOps & CI/CD<span class="s-sep">✦</span></span>
+          <span class="services-item">TypeScript<span class="s-sep">✦</span></span>
+          <!-- duplicate set for seamless loop -->
+          <span class="services-item">Full Stack Dev<span class="s-sep">✦</span></span>
+          <span class="services-item">Web Design<span class="s-sep">✦</span></span>
+          <span class="services-item">API Development<span class="s-sep">✦</span></span>
+          <span class="services-item">UI / UX<span class="s-sep">✦</span></span>
+          <span class="services-item">React & Node<span class="s-sep">✦</span></span>
+          <span class="services-item">Database Design<span class="s-sep">✦</span></span>
+          <span class="services-item">DevOps & CI/CD<span class="s-sep">✦</span></span>
+          <span class="services-item">TypeScript<span class="s-sep">✦</span></span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Expertise Section -->
+  <section class="expertise-sec" id="services">
+    <div class="expertise-header">
+      <div class="expertise-label">what i bring to the table</div>
+      <h2 class="sec-title">My <span>Expertise</span></h2>
+    </div>
+
+    <div class="expertise-grid">
+
+      <!-- Card 1 — Frontend & UI/UX -->
+      <div class="exp-card exp-card-1">
+        <span class="exp-card-num">01</span>
+
+        <div class="exp-code-block">
+          <div class="exp-dot-row"><span class="exp-dot r"></span><span class="exp-dot y"></span><span class="exp-dot g"></span></div>
+          <span class="exp-code-line"><span class="c-key">const</span> <span class="c-fn">Component</span> <span class="c-white">= () => {</span></span>
+          <span class="exp-code-line">  <span class="c-key">const</span> <span class="c-white">[theme] =</span> <span class="c-fn">useDesignTokens</span><span class="c-white">()</span></span>
+          <span class="exp-code-line">  <span class="c-key">return</span> <span class="c-white">(</span></span>
+          <span class="exp-code-line">    <span class="c-str">&lt;Section</span> <span class="c-key2">responsive</span> <span class="c-key2">wcag</span><span class="c-str">=</span><span class="c-num">"2.1"</span><span class="c-str">&gt;</span></span>
+          <span class="exp-code-line">      <span class="c-str">&lt;AnimatedUI</span> <span class="c-key2">from</span><span class="c-str">=</span><span class="c-num">"figma"</span> <span class="c-str">/&gt;</span></span>
+          <span class="exp-code-line">    <span class="c-str">&lt;/Section&gt;</span></span>
+          <span class="exp-code-line">  <span class="c-white">)</span></span>
+          <span class="exp-code-line"><span class="c-white">}</span></span>
+        </div>
+
+        <h3>Frontend & UI/UX</h3>
+        <p>
+          Turning <strong>Figma wireframes</strong> into pixel-perfect responsive interfaces with React.js, Django templates, CSS Grid/Flexbox, and SCSS. Reusable component libraries with <strong>keyframe animations</strong>, BrowserStack cross-device validation, and WCAG 2.1 throughout.
+        </p>
+        <div class="exp-stat-row">
+          <div class="exp-stat">
+            <span class="exp-stat-val">100%</span>
+            <span class="exp-stat-label">Cross-device</span>
+          </div>
+          <div class="exp-stat">
+            <span class="exp-stat-val">−30%</span>
+            <span class="exp-stat-label">UI Dev Time</span>
+          </div>
+          <div class="exp-stat">
+            <span class="exp-stat-val">2.1</span>
+            <span class="exp-stat-label">WCAG</span>
+          </div>
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">React.js</span>
+          <span class="exp-tag">SCSS</span>
+          <span class="exp-tag">Figma</span>
+          <span class="exp-tag">Django</span>
+        </div>
+      </div>
+
+      <!-- Card 2 — Full Stack -->
+      <div class="exp-card exp-card-2">
+        <span class="exp-card-num">02</span>
+
+        <div class="exp-code-block">
+          <div class="exp-dot-row"><span class="exp-dot r"></span><span class="exp-dot y"></span><span class="exp-dot g"></span></div>
+          <span class="exp-code-line"><span class="c-fn">app</span><span class="c-white">.</span><span class="c-key2">post</span><span class="c-white">(</span><span class="c-str">'/api/data'</span><span class="c-white">, </span><span class="c-fn">auth</span><span class="c-white">,</span></span>
+          <span class="exp-code-line">  <span class="c-key">async</span> <span class="c-white">(req, res) => {</span></span>
+          <span class="exp-code-line">    <span class="c-key">const</span> <span class="c-white">data =</span> <span class="c-key">await</span></span>
+          <span class="exp-code-line">      <span class="c-fn">db</span><span class="c-white">.</span><span class="c-key2">query</span><span class="c-white">(req.body)</span></span>
+          <span class="exp-code-line">    <span class="c-comment">// &lt;200ms · JWT · MVC</span></span>
+          <span class="exp-code-line">    <span class="c-fn">res</span><span class="c-white">.</span><span class="c-key2">json</span><span class="c-white">({ data, </span><span class="c-key2">ok</span><span class="c-white">:</span> <span class="c-key">true</span> <span class="c-white">})</span></span>
+          <span class="exp-code-line">  <span class="c-white">})</span></span>
+          <span class="exp-code-line"><span class="c-comment">// Docker · CI/CD · zero-downtime</span></span>
+        </div>
+
+        <h3>Full Stack Architecture</h3>
+        <p>
+          Building <strong>end-to-end web apps</strong> with React.js frontends and Node.js/Express backends in clean MVC patterns. Containerized with <strong>Docker</strong> and shipped via CI/CD pipelines for zero-downtime deployments across dev, staging, and production.
+        </p>
+        <div class="exp-stat-row">
+          <div class="exp-stat">
+            <span class="exp-stat-val">&lt;200ms</span>
+            <span class="exp-stat-label">API Response</span>
+          </div>
+          <div class="exp-stat">
+            <span class="exp-stat-val">~40%</span>
+            <span class="exp-stat-label">Re-renders Cut</span>
+          </div>
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">Node.js</span>
+          <span class="exp-tag">Express</span>
+          <span class="exp-tag">Docker</span>
+          <span class="exp-tag">CI/CD</span>
+          <span class="exp-tag">JWT</span>
+        </div>
+      </div>
+
+      <!-- Card 3 — Database & Performance -->
+      <div class="exp-card exp-card-3">
+        <span class="exp-card-num">03</span>
+
+        <div class="exp-code-block">
+          <div class="exp-dot-row"><span class="exp-dot r"></span><span class="exp-dot y"></span><span class="exp-dot g"></span></div>
+          <span class="exp-code-line"><span class="c-comment">// schema · validation · perf</span></span>
+          <span class="exp-code-line"><span class="c-key">const</span> <span class="c-white">UserSchema =</span> <span class="c-key">new</span> <span class="c-fn">Schema</span><span class="c-white">({</span></span>
+          <span class="exp-code-line">  <span class="c-key2">name</span><span class="c-white">: {</span> <span class="c-key2">type</span><span class="c-white">: String,</span></span>
+          <span class="exp-code-line">         <span class="c-key2">required</span><span class="c-white">:</span> <span class="c-key">true</span> <span class="c-white">},</span></span>
+          <span class="exp-code-line">  <span class="c-key2">cache</span><span class="c-white">:</span> <span class="c-fn">memoize</span><span class="c-white">(query),</span></span>
+          <span class="exp-code-line">  <span class="c-key2">load</span><span class="c-white">:</span> <span class="c-str">'lazy'</span></span>
+          <span class="exp-code-line"><span class="c-white">})</span></span>
+          <span class="exp-code-line"><span class="c-comment">// pg · mongo · mysql</span></span>
+        </div>
+
+        <h3>Database & Performance</h3>
+        <p>
+          Designing efficient data layers with <strong>PostgreSQL, MongoDB, and MySQL</strong> — Mongoose ODM schema validation, JDBC-backed persistence, and optimized query patterns. Boosting runtime performance via <strong>lazy loading, memoization, and debouncing</strong> tracked through Lighthouse.
+        </p>
+        <div class="exp-stat-row">
+          <div class="exp-stat">
+            <span class="exp-stat-val">3</span>
+            <span class="exp-stat-label">DB Engines</span>
+          </div>
+          <div class="exp-stat">
+            <span class="exp-stat-val">~40%</span>
+            <span class="exp-stat-label">Perf Gain</span>
+          </div>
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">PostgreSQL</span>
+          <span class="exp-tag">MongoDB</span>
+          <span class="exp-tag">MySQL</span>
+          <span class="exp-tag">React Query</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section class="work-sec" id="work">
+    <h2 class="sec-title">Selected <span>Work</span></h2>
+
+    <div class="projects-grid">
+
+      <a href="https://github.com/asimghmr" target="_blank" class="project-card">
+        <div class="pj-header">
+          <h3 class="pj-title">Cruise</h3>
+          <div class="pj-link">↑</div>
+        </div>
+        <div class="pj-metrics">
+          <span class="pj-metric">Full Stack</span>
+          <span class="pj-metric">Vehicle Booking</span>
+        </div>
+        <p class="pj-desc">Full-featured vehicle booking platform designed for scale. Implemented optimized database schemas and a responsive user dashboard for seamless booking experiences.</p>
+        <div class="pj-tech">
+          <span>React.js</span>
+          <span>Node.js</span>
+          <span>PostgreSQL</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/asimghmr" target="_blank" class="project-card">
+        <div class="pj-header">
+          <h3 class="pj-title">Skillit</h3>
+          <div class="pj-link">↑</div>
+        </div>
+        <div class="pj-metrics">
+          <span class="pj-metric">Freelance Platform</span>
+          <span class="pj-metric">Real-time</span>
+        </div>
+        <p class="pj-desc">Connecting freelancers with clients via dynamic search and real-time interaction. Engineered RESTful APIs with JWT security ensuring sub-200ms latency.</p>
+        <div class="pj-tech">
+          <span>Express.js</span>
+          <span>MongoDB</span>
+          <span>WebSockets</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/asimghmr" target="_blank" class="project-card">
+        <div class="pj-header">
+          <h3 class="pj-title">Gyanseekh</h3>
+          <div class="pj-link">↑</div>
+        </div>
+        <div class="pj-metrics">
+          <span class="pj-metric">LMS</span>
+          <span class="pj-metric">Secure Access</span>
+        </div>
+        <p class="pj-desc">Centralized e-learning platform featuring JWT-secured APIs for robust state management. Optimized core backend queries to efficiently deliver real-time course data to thousands of students.</p>
+        <div class="pj-tech">
+          <span>React.js</span>
+          <span>PostgreSQL</span>
+          <span>JWT</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/asimghmr" target="_blank" class="project-card">
+        <div class="pj-header">
+          <h3 class="pj-title">ShowMeShoe</h3>
+          <div class="pj-link">↑</div>
+        </div>
+        <div class="pj-metrics">
+          <span class="pj-metric">E-Commerce</span>
+          <span class="pj-metric">Payment Integration</span>
+        </div>
+        <p class="pj-desc">E-commerce application for footwear with end-to-end shopping cart functionality, user auth, and payment gateway architecture built iteratively through agile processes.</p>
+        <div class="pj-tech">
+          <span>Node.js</span>
+          <span>MongoDB</span>
+          <span>React</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-sec" id="contact">
+    <div class="contact-wrap">
+      <h2 class="contact-title">Let's build<br>something.</h2>
+      <p class="contact-desc">Currently available for freelance work and full-time opportunities. If you're looking for a developer who cares about architecture, design, and user experience, let's talk.</p>
+
+      <a href="mailto:asimghmr@gmail.com" class="contact-btn">
+        Start a Project <span>→</span>
+      </a>
+
+      <a href="mailto:asimghmr@gmail.com" class="contact-email">asimghmr@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
